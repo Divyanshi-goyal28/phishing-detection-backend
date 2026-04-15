@@ -1,0 +1,10 @@
+{
+  "name": "phishguard-backend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "py app.py",
+    "dev": "py app.py",
+    "server": "py app.py"
+  }
+}
